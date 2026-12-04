@@ -84,7 +84,7 @@ export const profile: Profile = {
       name: "YF Dental",
       summary:
         "Clinic site for two Western Sydney practices, built around free-consult bookings.",
-      url: "https://yfdental.vercel.app/",
+      url: "https://yfdental.musme.co/",
       image: { src: "/projects/yfdental.jpg", alt: "YF Dental website" },
       tags: ["Web", "Bookings", "SEO"],
     },
@@ -92,7 +92,7 @@ export const profile: Profile = {
       name: "Bubish",
       summary:
         "Editorial site for a landscape, irrigation and interior studio in Islamabad.",
-      url: "https://bubish.vercel.app/",
+      url: "https://bubish.musme.co/",
       image: { src: "/projects/bubish.jpg", alt: "Bubish website" },
       tags: ["Brand", "UI", "Motion"],
     },
