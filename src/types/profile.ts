@@ -68,6 +68,12 @@ export interface EducationItem {
   period: string;
 }
 
+export interface ContentAccount {
+  name: string;
+  handle: string;
+  href: string;
+}
+
 export interface SocialLink {
   label: string;
   handle: string;
@@ -89,6 +95,7 @@ export interface Profile {
   services: readonly ServiceItem[];
   projects: readonly ProjectItem[];
   tools: readonly ToolItem[];
+  contentAccounts: readonly ContentAccount[];
   experience: readonly ExperienceItem[];
   education: readonly EducationItem[];
   socials: readonly SocialLink[];

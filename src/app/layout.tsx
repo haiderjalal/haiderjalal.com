@@ -70,7 +70,7 @@ const personJsonLd = JSON.stringify({
   name: profile.name,
   url: siteUrl,
   description: profile.description,
-  jobTitle: ["AI generalist", "Software engineer"],
+  jobTitle: ["Full stack product engineer", "AI automation and RAG"],
   // The Musme website describes the company rather than the person, so it stays out of sameAs.
   sameAs: profile.socials
     .filter((social) => social.icon !== "website")

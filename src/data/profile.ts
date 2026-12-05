@@ -5,12 +5,12 @@ import type { Profile } from "@/types/profile";
 // and projects from the previous portfolio. Personal contact details from the PDF are left out on purpose.
 export const profile: Profile = {
   name: "Haider Jalal",
-  headline: "AI generalist and software engineer",
+  headline: "Full stack product engineer",
   description:
-    "AI generalist and software engineer based in Islamabad, Pakistan. Founder of Musme, taking on AI consultancy and remote freelance projects.",
+    "Full stack product engineer based in Islamabad, Pakistan, building AI automations, AI integrations, RAG systems, and AI content. Founder of Musme, working with clients remotely.",
   intro:
-    "I help businesses grow with AI through automation, content, and websites. Based in Islamabad, working with clients remotely.",
-  roles: ["AI generalist", "Software engineer", "Founder, Musme"],
+    "I build full stack products and AI systems, including automations, integrations, RAG, and AI receptionists. Based in Islamabad, working with clients remotely.",
+  roles: ["Full stack product engineer", "AI automation and RAG", "Founder, Musme"],
   location: { city: "Islamabad", country: "Pakistan", countryCode: "PK" },
   agency: {
     name: "Musme",
@@ -22,50 +22,51 @@ export const profile: Profile = {
     alt: "Portrait of Haider Jalal",
   },
   about: {
-    heading: "Hands-on across AI and software.",
+    heading: "Full stack, with AI built in.",
     paragraphs: [
-      "I'm an AI generalist and software engineer based in Islamabad, Pakistan.",
-      "I've worked with startups and organizations at different stages. Today I'm the founder of Musme, and I take on AI consultancy and remote freelance projects for clients.",
+      "I'm a full stack product engineer based in Islamabad, Pakistan. I build the interface, the back end, and the integrations that hold a product together.",
+      "My AI work covers automations, integrations, and RAG systems. I've built RAG systems for Diffie, a healthcare hospital, and for a large car showroom, and an AI receptionist for dental clinics. I'm also the founder of Musme, and I make UGC and marketing content with AI, including video editing.",
     ],
     facts: [
       { label: "Based in", value: "Islamabad, Pakistan" },
       { label: "Working", value: "Remote, with clients" },
-      { label: "Focus", value: "AI consultancy, automation, content, websites" },
+      { label: "Focus", value: "Full stack, AI systems, content" },
       { label: "Founder of", value: "Musme" },
     ],
   },
   tickerItems: [
-    "AI consultancy",
+    "Full stack products",
     "AI automation",
-    "AI content",
-    "Websites",
-    "Remote freelance",
+    "AI integrations",
+    "RAG systems",
+    "AI receptionists",
+    "AI content and video",
   ],
   services: [
     {
-      title: "AI consultancy",
+      title: "Full stack products",
       description:
-        "Practical guidance on where AI fits your business, what to build first, and how to roll it out.",
-      icon: "consultancy",
+        "Websites and web apps built end to end, from the interface to the back end, that load fast and work on every device.",
+      icon: "websites",
+      image: { src: "/projects/yfdental.jpg", alt: "YF Dental website" },
     },
     {
-      title: "AI automation",
+      title: "AI automation and integrations",
       description:
-        "Workflows that connect your tools and remove repetitive manual work.",
+        "Workflows and integrations that connect your tools, remove repetitive manual work, and bring AI into the systems you already use.",
       icon: "automation",
     },
     {
-      title: "AI content",
+      title: "RAG and AI receptionists",
       description:
-        "AI-assisted content production for brands, from first concept to finished assets.",
-      icon: "content",
+        "RAG systems that answer from your own data, built for Diffie, a healthcare hospital, and a large car showroom. AI receptionists for dental clinics.",
+      icon: "consultancy",
     },
     {
-      title: "Websites",
+      title: "AI content and video",
       description:
-        "Fast, modern websites and web apps that load quickly and work on every device.",
-      icon: "websites",
-      image: { src: "/projects/yfdental.jpg", alt: "YF Dental website" },
+        "UGC and marketing content for Instagram and TikTok, made with AI, plus video editing from concept to finished edit.",
+      icon: "content",
     },
   ],
   projects: [
@@ -164,6 +165,28 @@ export const profile: Profile = {
       tags: ["Dental", "Healthcare", "Orlando"],
     },
   ],
+  contentAccounts: [
+    {
+      name: "Divers Optics",
+      handle: "diversoptics",
+      href: "https://instagram.com/diversoptics",
+    },
+    {
+      name: "OptiSource PK",
+      handle: "optisourcepk",
+      href: "https://instagram.com/optisourcepk",
+    },
+    {
+      name: "HonyB",
+      handle: "honeyb.io",
+      href: "https://instagram.com/honeyb.io",
+    },
+    {
+      name: "Mama Crochet",
+      handle: "mamacrochet",
+      href: "https://instagram.com/mamacrochet",
+    },
+  ],
   tools: [
     {
       name: "TestShift",
@@ -227,18 +250,6 @@ export const profile: Profile = {
         "AI automation, AI content, and digital products for owner-led businesses.",
     },
     {
-      role: "Deputy Director",
-      organization: "Anti Narcotics & Crime Control (ANCC)",
-      period: "Nov 2023 - Present",
-      summary:
-        "Manages a dual role strengthening human capital and digital infrastructure for a nationwide mission against drug abuse and crime.",
-    },
-    {
-      role: "Assistant Director",
-      organization: "Anti Narcotics & Crime Control (ANCC)",
-      period: "Mar 2023 - Nov 2023",
-    },
-    {
       role: "Quality Assurance Engineer",
       organization: "ScholarBee",
       period: "Jul 2025 - Aug 2025",
@@ -265,13 +276,6 @@ export const profile: Profile = {
       period: "Feb 2025 - Mar 2025",
       summary:
         "Supported planning for a Global Experiential Learning Event and helped define project scope, goals, and deliverables with cross-functional teams.",
-    },
-    {
-      role: "Student",
-      organization: "School of Leadership Foundation",
-      period: "Feb 2024 - Apr 2024",
-      summary:
-        "Completed the three-month Green Urban Development School (GUDS) course.",
     },
     {
       role: "Full Stack Developer",

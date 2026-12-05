@@ -1,6 +1,6 @@
 # Haider Jalal | Portfolio
 
-Portfolio site for Haider Jalal, AI generalist and software engineer based in Islamabad, Pakistan.
+Portfolio site for Haider Jalal, full stack product engineer based in Islamabad, Pakistan.
 
 Built with Next.js 16, React 19, Tailwind CSS v4, and Motion.
 
