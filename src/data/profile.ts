@@ -25,7 +25,7 @@ export const profile: Profile = {
     heading: "Full stack, with AI built in.",
     paragraphs: [
       "I'm a full stack product engineer based in Islamabad, Pakistan. I build the interface, the back end, and the integrations that hold a product together.",
-      "My AI work covers automations, integrations, and RAG systems. I've built RAG systems for Diffie, a healthcare hospital, and for a large car showroom, and an AI receptionist for dental clinics. I'm also the founder of Musme, and I make UGC and marketing content with AI, including video editing.",
+      "My AI work covers automations, integrations, and RAG systems. I've built RAG systems for Defi, a healthcare hospital, and for a large car showroom, and an AI receptionist for dental clinics. I'm also the founder of Musme, and I make UGC and marketing content with AI, including video editing.",
     ],
     facts: [
       { label: "Based in", value: "Islamabad, Pakistan" },
@@ -59,7 +59,7 @@ export const profile: Profile = {
     {
       title: "RAG and AI receptionists",
       description:
-        "RAG systems that answer from your own data, built for Diffie, a healthcare hospital, and a large car showroom. AI receptionists for dental clinics.",
+        "RAG systems that answer from your own data, built for Defi, a healthcare hospital, and a large car showroom. AI receptionists for dental clinics.",
       icon: "consultancy",
     },
     {
@@ -178,8 +178,8 @@ export const profile: Profile = {
     },
     {
       name: "HonyB",
-      handle: "honeyb.io",
-      href: "https://instagram.com/honeyb.io",
+      handle: "honyb",
+      href: "https://instagram.com/honyb",
     },
     {
       name: "Mama Crochet",
