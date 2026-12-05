@@ -12,7 +12,8 @@ interface ToolsProps {
 }
 
 // The owner's own tools get a dark spotlight band, so they stand apart from client work.
-// Each card's image and text sit at different depths, so tilting the card shows real depth.
+// Only the screenshot floats forward in 3D. The text stays flat, because a translateZ offset magnifies
+// text under perspective and pushes it past the card's padding and border.
 // With an odd count, the last card spans both columns, so the grid never leaves an empty cell.
 export function Tools({ tools }: ToolsProps): ReactElement {
   const lastSpansRow = tools.length % 2 === 1;
@@ -73,10 +74,7 @@ export function Tools({ tools }: ToolsProps): ReactElement {
                       />
                     </div>
 
-                    <div
-                      className="flex flex-1 flex-col gap-5"
-                      style={{ transform: "translateZ(56px)" }}
-                    >
+                    <div className="flex flex-1 flex-col gap-5">
                       <div>
                         <span className="inline-flex rounded-full border border-background/30 px-3 py-1 font-mono text-xs text-background/85">
                           {tool.badge}
