@@ -2,6 +2,7 @@ import type { ReactElement } from "react";
 
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
+import { ContentAccounts } from "@/components/sections/ContentAccounts";
 import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Tools } from "@/components/sections/Tools";
@@ -21,6 +22,7 @@ export default function HomePage(): ReactElement {
       <Tools tools={profile.tools} />
       <About about={profile.about} portrait={profile.portrait} />
       <Services items={profile.services} />
+      <ContentAccounts accounts={profile.contentAccounts} />
       <Work projects={profile.projects} />
       {hasCareerHistory ? (
         <Experience experience={profile.experience} education={profile.education} />

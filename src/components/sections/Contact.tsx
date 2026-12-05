@@ -40,7 +40,7 @@ export function Contact({ socials }: ContactProps): ReactElement {
             id="contact-heading"
             className="relative max-w-3xl text-4xl font-semibold tracking-[-0.035em] md:text-6xl"
           >
-            I take on AI consultancy and remote projects.
+            I take on full stack and AI projects, remotely.
           </h2>
           <p className="relative mt-6 max-w-2xl text-lg text-background/75">
             Reach out on LinkedIn, Facebook, Instagram, or through the Musme website to start
