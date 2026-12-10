@@ -153,17 +153,6 @@ export const profile: Profile = {
       image: { src: "/projects/crema.jpg", alt: "Crema Lounge website" },
       tags: ["Coffee", "Brunch", "Events"],
     },
-    {
-      name: "Contemporary Dental Care",
-      summary:
-        "Patient-focused dental care in Orlando and Ocoee, Florida, covering routine care, emergency visits, implants, cosmetic treatment, and clear aligners.",
-      url: "https://contemporarydentalcare.com/",
-      image: {
-        src: "/projects/contemporary-dental-care.jpg",
-        alt: "Contemporary Dental Care website",
-      },
-      tags: ["Dental", "Healthcare", "Orlando"],
-    },
   ],
   contentAccounts: [
     {
